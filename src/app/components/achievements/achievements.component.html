@@ -11,10 +11,10 @@
         <div class="tab-content">
           <div class="running-grid">
             <mat-card *ngFor="let category of runningAchievements" class="running-card">
-              <mat-card-header>
+              <div class="card-header">
                 <mat-icon class="distance-icon">{{ category.icon }}</mat-icon>
-                <mat-card-title>{{ category.distance }} Race</mat-card-title>
-              </mat-card-header>
+                <h3 class="card-title">{{ category.distance }}</h3>
+              </div>
               <mat-card-content>
                 <div class="achievements-list">
                   <div *ngFor="let achievement of category.achievements" class="achievement-item">

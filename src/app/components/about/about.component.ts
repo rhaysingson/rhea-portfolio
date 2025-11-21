@@ -20,7 +20,7 @@ export class AboutComponent {
     {
       icon: 'code',
       title: 'Full Stack Developer',
-      description: 'Expertise in both frontend and backend technologies'
+      description: 'Beginner level in both frontend and backend technologies'
     },
     {
       icon: 'directions_run',

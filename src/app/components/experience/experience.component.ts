@@ -15,7 +15,7 @@ export class ExperienceComponent {
     {
       title: 'Full Stack Software Engineer',
       company: 'Tech Company',
-      period: '2022 - Present',
+      period: '2024 - Present',
       icon: 'computer',
       description: 'Developing and maintaining full-stack applications using modern web technologies.',
       responsibilities: [
@@ -29,7 +29,7 @@ export class ExperienceComponent {
     {
       title: 'Industrial Engineer',
       company: 'Manufacturing Company',
-      period: '2020 - 2022',
+      period: '2021 - 2024',
       icon: 'precision_manufacturing',
       description: 'Applied engineering principles to optimize production processes and increase efficiency.',
       responsibilities: [
@@ -45,13 +45,15 @@ export class ExperienceComponent {
   education = [
     {
       degree: 'Bachelor of Science in Industrial Engineering',
-      institution: 'University Name',
-      period: '2016 - 2020',
+      institution: 'University of San Carlos - Talamban Campus',
+      period: '2015 - 2020',
       icon: 'school',
       highlights: [
+        'Working Scholar',
         'Specialized in Operations Research and Systems Engineering',
-        'Senior thesis on Process Optimization in Manufacturing',
-        'Dean\'s List multiple semesters'
+        'Junior thesis on Process Optimization in Manufacturing',
+        'Active member of Industrial Engineering Society',
+        'Completed internships in manufacturing and process improvement'
       ]
     }
   ];

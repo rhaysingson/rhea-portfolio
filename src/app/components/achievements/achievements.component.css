@@ -51,24 +51,29 @@
   box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
-.running-card mat-card-header {
+.card-header {
   display: flex;
   align-items: center;
   margin-bottom: 20px;
+  padding: 16px;
+  padding-bottom: 0;
 }
 
 .distance-icon {
-  font-size: 32px;
-  width: 32px;
-  height: 32px;
+  font-size: 40px;
+  width: 40px;
+  height: 40px;
   color: #e91e63;
   margin-right: 15px;
+  order: 1;
 }
 
-.running-card mat-card-title {
+.card-title {
   font-size: 1.5rem;
   font-weight: 600;
   color: #333;
+  margin: 0;
+  order: 2;
 }
 
 .achievements-list {

@@ -14,15 +14,15 @@ import { MatTabsModule } from '@angular/material/tabs';
 export class AchievementsComponent {
   runningAchievements = [
     {
-      distance: '5km',
-      icon: 'directions_run',
+      distance: '5km Race',
+      icon: 'sports_score',
       achievements: [
         { place: '4th Place', event: 'Gaisano Run 5K', time: '17:14', year: '2025' }
       ]
     },
     {
-      distance: '10km',
-      icon: 'directions_run',
+      distance: '10km Race',
+      icon: 'emoji_events',
       achievements: [
         { place: '1st Place', event: 'HOKA Santa Barley TRA Leg 3 10K', time: '48:22', year: '2025' },
         { place: '2nd Place', event: 'CEBU RUN TO TOPS Marathon 10K', time: '1:20:03', year: '2025' },
@@ -31,8 +31,8 @@ export class AchievementsComponent {
       ]
     },
     {
-      distance: '12km',
-      icon: 'directions_run',
+      distance: '12km Race',
+      icon: 'military_tech',
       achievements: [
         { place: '1st Place', event: 'Decathlon Half Marathon 12K', time: '57:54', year: '2025' },
         { place: '1st Place', event: 'Grab SuperTakbo 12K', time: '1:00:08', year: '2025' },
@@ -41,8 +41,8 @@ export class AchievementsComponent {
       ]
     },
     {
-      distance: '16km',
-      icon: 'directions_run',
+      distance: '16km Race',
+      icon: 'workspace_premium',
       achievements: [
         { place: '3rd Place', event: 'OceanJet RUN 16K', time: '1:33:34', year: '2025' }
       ]
