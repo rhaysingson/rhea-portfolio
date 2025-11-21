@@ -1,27 +1,94 @@
-# RheaPortfolio
+# Rhea Portfolio
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.1.
+A professional portfolio website showcasing skills, experience, and achievements as a Full Stack Software Engineer and competitive athlete.
 
-## Development server
+## About
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+This portfolio highlights:
+- **Industrial Engineering Background**: Graduated with strong analytical and problem-solving skills
+- **Full Stack Development**: Expertise in both frontend (Angular, React) and backend (Node.js, Python, Java) technologies
+- **Athletic Achievements**: Podium finishes in 5km, 10km, 12km, and 16km running competitions
 
-## Code scaffolding
+## Technologies Used
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- **Frontend**: Angular 17, TypeScript, Angular Material UI
+- **Styling**: Material Design Components, Custom CSS
+- **Icons**: Material Icons
+- **Build Tool**: Angular CLI
 
-## Build
+## Project Structure
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```
+src/app/
+├── components/
+│   ├── header/           # Navigation header with smooth scrolling
+│   ├── hero/            # Landing section with introduction
+│   ├── about/           # Background and highlights
+│   ├── skills/          # Technical and soft skills
+│   ├── experience/      # Work experience and education
+│   ├── achievements/    # Running and professional awards
+│   └── contact/         # Contact form and social links
+├── app.component.*      # Main app component
+└── app.config.ts        # App configuration with Material setup
+```
 
-## Running unit tests
+## Features
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- ✨ Modern, responsive design
+- 🎨 Material UI components and icons
+- 📱 Mobile-friendly layout
+- 🎯 Smooth scroll navigation
+- 🏃 Dedicated achievements section for running podiums
+- 💼 Professional experience timeline
+- 📧 Contact form with validation
+- 🎭 Tabbed interface for different achievement categories
 
-## Running end-to-end tests
+## Development
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
 
-## Further help
+### Installation
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+npm install
+```
+
+### Development Server
+
+```bash
+npm start
+```
+
+Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+
+### Build
+
+```bash
+npm run build
+```
+
+The build artifacts will be stored in the `dist/` directory.
+
+## Customization
+
+To customize this portfolio for your own use:
+
+1. **Personal Information**: Update the content in each component (hero, about, experience, etc.)
+2. **Skills**: Modify the `skillCategories` array in `skills.component.ts`
+3. **Experience**: Update the `experiences` and `education` arrays in `experience.component.ts`
+4. **Achievements**: Update running times and professional awards in `achievements.component.ts`
+5. **Contact Info**: Update social links and contact details in `contact.component.ts` and `hero.component.ts`
+6. **Colors**: Customize the theme in `styles.css` by modifying the CSS variables
+7. **Profile Image**: Replace the placeholder in `hero.component` with your own image
+
+## Contact
+
+- Email: your.email@example.com
+- LinkedIn: [Your LinkedIn]
+- GitHub: [Your GitHub]
+
+## License
+
+This project is open source and available for personal use.

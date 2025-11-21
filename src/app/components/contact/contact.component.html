@@ -1,0 +1,76 @@
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2 class="section-title">Get In Touch</h2>
+    
+    <div class="contact-content">
+      <div class="contact-info-section">
+        <h3>Let's Connect</h3>
+        <p class="contact-intro">
+          I'm always open to discussing new opportunities, collaborations, or just having a chat about 
+          technology and running. Feel free to reach out!
+        </p>
+        
+        <div class="contact-cards">
+          <a *ngFor="let info of contactInfo" 
+             [href]="info.link || '#'" 
+             [class.disabled]="!info.link"
+             class="contact-card"
+             target="_blank">
+            <mat-icon>{{ info.icon }}</mat-icon>
+            <div class="contact-card-text">
+              <div class="contact-card-title">{{ info.title }}</div>
+              <div class="contact-card-value">{{ info.value }}</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-section">
+        <mat-card>
+          <mat-card-content>
+            <h3>Send a Message</h3>
+            <form (ngSubmit)="onSubmit()" #contactFormRef="ngForm">
+              <mat-form-field appearance="outline" class="full-width">
+                <mat-label>Name</mat-label>
+                <input matInput [(ngModel)]="contactForm.name" name="name" required>
+                <mat-icon matPrefix>person</mat-icon>
+              </mat-form-field>
+
+              <mat-form-field appearance="outline" class="full-width">
+                <mat-label>Email</mat-label>
+                <input matInput type="email" [(ngModel)]="contactForm.email" name="email" required>
+                <mat-icon matPrefix>email</mat-icon>
+              </mat-form-field>
+
+              <mat-form-field appearance="outline" class="full-width">
+                <mat-label>Message</mat-label>
+                <textarea matInput 
+                          [(ngModel)]="contactForm.message" 
+                          name="message" 
+                          rows="6" 
+                          required></textarea>
+                <mat-icon matPrefix>message</mat-icon>
+              </mat-form-field>
+
+              <button mat-raised-button 
+                      color="primary" 
+                      type="submit" 
+                      class="submit-button"
+                      [disabled]="!contactFormRef.form.valid">
+                <mat-icon>send</mat-icon>
+                Send Message
+              </button>
+            </form>
+          </mat-card-content>
+        </mat-card>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-content">
+    <p>&copy; 2025 Rhea Portfolio. Built with Angular & Material Design.</p>
+    <p class="footer-tagline">Engineering Excellence | Full Stack Development | Athletic Excellence</p>
+  </div>
+</footer>

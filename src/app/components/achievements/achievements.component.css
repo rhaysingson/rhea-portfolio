@@ -1,0 +1,214 @@
+.achievements-section {
+  padding: 80px 20px;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #333;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(135deg, #e91e63 0%, #ff5252 100%);
+}
+
+.achievements-tabs {
+  margin-top: 30px;
+}
+
+.tab-content {
+  padding: 30px 0;
+}
+
+.running-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 30px;
+}
+
+.running-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.running-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.running-card mat-card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.distance-icon {
+  font-size: 32px;
+  width: 32px;
+  height: 32px;
+  color: #e91e63;
+  margin-right: 15px;
+}
+
+.running-card mat-card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.achievements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.achievement-item:hover {
+  background: #f0f0f0;
+}
+
+.medal-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+}
+
+.medal-badge mat-icon {
+  font-size: 36px;
+  width: 36px;
+  height: 36px;
+}
+
+.medal-1st mat-icon { color: #FFD700; }
+.medal-2nd mat-icon { color: #C0C0C0; }
+.medal-3rd mat-icon { color: #CD7F32; }
+
+.place {
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 5px;
+  color: #666;
+}
+
+.achievement-details {
+  flex: 1;
+}
+
+.achievement-details h4 {
+  margin: 0 0 10px;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.achievement-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.achievement-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.achievement-meta mat-icon {
+  font-size: 16px;
+  width: 16px;
+  height: 16px;
+}
+
+.professional-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.professional-card {
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.professional-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.professional-card mat-card-content {
+  padding: 30px 20px;
+}
+
+.award-icon {
+  margin-bottom: 20px;
+}
+
+.award-icon mat-icon {
+  font-size: 64px;
+  width: 64px;
+  height: 64px;
+  color: #e91e63;
+}
+
+.professional-card h3 {
+  font-size: 1.3rem;
+  margin: 15px 0;
+  color: #333;
+}
+
+.professional-card p {
+  color: #666;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+.award-year {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 5px 15px;
+  background: linear-gradient(135deg, #e91e63 0%, #ff5252 100%);
+  color: white;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .running-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}

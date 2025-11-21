@@ -1,0 +1,32 @@
+<mat-toolbar color="primary" class="header">
+  <div class="header-content">
+    <div class="logo">
+      <mat-icon>terminal</mat-icon>
+      <span class="logo-text">Rhea Portfolio</span>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <nav class="nav-menu desktop-menu">
+      <button mat-button *ngFor="let item of menuItems" (click)="scrollToSection(item.link)">
+        <mat-icon>{{ item.icon }}</mat-icon>
+        {{ item.label }}
+      </button>
+    </nav>
+
+    <!-- Mobile Hamburger Button -->
+    <button mat-icon-button class="mobile-menu-button" (click)="toggleMobileMenu()">
+      <mat-icon>{{ isMobileMenuOpen ? 'close' : 'menu' }}</mat-icon>
+    </button>
+  </div>
+</mat-toolbar>
+
+<!-- Mobile Menu Drawer -->
+<div class="mobile-menu-overlay" [class.open]="isMobileMenuOpen" (click)="toggleMobileMenu()"></div>
+<nav class="mobile-menu" [class.open]="isMobileMenuOpen">
+  <mat-list>
+    <mat-list-item *ngFor="let item of menuItems" (click)="scrollToSection(item.link)">
+      <mat-icon matListItemIcon>{{ item.icon }}</mat-icon>
+      <span matListItemTitle>{{ item.label }}</span>
+    </mat-list-item>
+  </mat-list>
+</nav>

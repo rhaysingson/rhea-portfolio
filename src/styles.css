@@ -1,1 +1,27 @@
-/* You can add global styles to this file, and also import other style files */
+﻿@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Material Theme Colors - Athletic Feminine Theme */
+:root {
+  --primary-color: #e91e63;
+  --accent-color: #ff5252;
+  --athletic-pink: #ec407a;
+  --energetic-coral: #ff6090;
+  --power-red: #f50057;
+}

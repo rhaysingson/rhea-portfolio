@@ -1,0 +1,47 @@
+<section id="achievements" class="achievements-section">
+  <div class="container">
+    <h2 class="section-title">Achievements & Awards</h2>
+    
+    <mat-tab-group class="achievements-tabs">
+      <mat-tab>
+        <ng-template mat-tab-label>
+          <mat-icon>emoji_events</mat-icon>
+          Running Achievements
+        </ng-template>
+        <div class="tab-content">
+          <div class="running-grid">
+            <mat-card *ngFor="let category of runningAchievements" class="running-card">
+              <mat-card-header>
+                <mat-icon class="distance-icon">{{ category.icon }}</mat-icon>
+                <mat-card-title>{{ category.distance }} Race</mat-card-title>
+              </mat-card-header>
+              <mat-card-content>
+                <div class="achievements-list">
+                  <div *ngFor="let achievement of category.achievements" class="achievement-item">
+                    <div class="medal-badge" [class]="'medal-' + achievement.place.split(' ')[0].toLowerCase()">
+                      <mat-icon>emoji_events</mat-icon>
+                      <span class="place">{{ achievement.place }}</span>
+                    </div>
+                    <div class="achievement-details">
+                      <h4>{{ achievement.event }}</h4>
+                      <div class="achievement-meta">
+                        <span class="time">
+                          <mat-icon>timer</mat-icon>
+                          {{ achievement.time }}
+                        </span>
+                        <span class="year">
+                          <mat-icon>calendar_today</mat-icon>
+                          {{ achievement.year }}
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </mat-card-content>
+            </mat-card>
+          </div>
+        </div>
+      </mat-tab>
+    </mat-tab-group>
+  </div>
+</section>

@@ -1,0 +1,39 @@
+<section class="carousel-section">
+  <div class="container">
+    <h2 class="section-title">Running Journey</h2>
+    <p class="section-subtitle">Moments from my competitive running career</p>
+    
+    <div class="carousel-container" (mouseenter)="onMouseEnter()" (mouseleave)="onMouseLeave()">
+      <button mat-icon-button class="carousel-control prev" (click)="prevSlide()" aria-label="Previous photo">
+        <mat-icon>chevron_left</mat-icon>
+      </button>
+
+      <div class="carousel-slides">
+        <div *ngFor="let photo of runningPhotos; let i = index" 
+             class="carousel-slide"
+             [class.active]="i === currentIndex">
+          <div class="photo-wrapper">
+            <img [src]="photo.url" [alt]="photo.caption" class="carousel-image">
+            <div class="photo-caption">
+              <mat-icon>emoji_events</mat-icon>
+              <span>{{ photo.caption }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button mat-icon-button class="carousel-control next" (click)="nextSlide()" aria-label="Next photo">
+        <mat-icon>chevron_right</mat-icon>
+      </button>
+
+      <div class="carousel-indicators">
+        <button *ngFor="let photo of runningPhotos; let i = index"
+                class="indicator"
+                [class.active]="i === currentIndex"
+                (click)="goToSlide(i)"
+                [attr.aria-label]="'Go to photo ' + (i + 1)">
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
