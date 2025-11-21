@@ -12,10 +12,10 @@ import { MatIconModule } from '@angular/material/icon';
 })
 export class HeroComponent {
   socialLinks = [
-    { icon: 'facebook', url: 'https://facebook.com/yourprofile', label: 'Facebook' },
-    { icon: 'chat', url: 'https://m.me/yourprofile', label: 'Messenger' },
-    { icon: 'camera_alt', url: 'https://instagram.com/yourprofile', label: 'Instagram' },
+    { icon: 'facebook', url: 'https://facebook.com/rhaysingson', label: 'Facebook' },
+    { icon: 'chat', url: 'https://m.me/rhaysingson', label: 'Messenger' },
+    { icon: 'camera_alt', url: 'https://instagram.com/rheeythm', label: 'Instagram' },
     { icon: 'chat_bubble', url: 'https://twitter.com/yourprofile', label: 'Twitter' },
-    { icon: 'music_note', url: 'https://tiktok.com/@yourprofile', label: 'TikTok' }
+    { icon: 'music_note', url: 'https://tiktok.com/@yrhaysingson', label: 'TikTok' }
   ];
 }
