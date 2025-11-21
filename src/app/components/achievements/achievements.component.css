@@ -216,4 +216,8 @@
     align-items: center;
     text-align: center;
   }
+
+  .achievement-meta {
+    justify-content: center;
+  }
 }
